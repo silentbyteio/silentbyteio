@@ -45,15 +45,3 @@ I spend most of my time building projects, working with code, and experimenting 
 - Embedded systems
 - Electronics
 
-## GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=silentbyteio&show_icons=true&theme=transparent&hide_border=true&title_color=ff3333&icon_color=ff3333" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=silentbyteio&layout=compact&theme=transparent&hide_border=true&title_color=ff3333" width="49%" />
-</p>
-
----
-
-<p align="center">
-  <a href="https://github.com/silentbyteio">GitHub</a>
-</p>
